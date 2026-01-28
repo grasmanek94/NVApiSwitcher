@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="NVApiSwitcher.cpp" />
+    <ClCompile Include="nvapi-main\NvApiDriverSettings.c">
+      <Filter>nvapi-main</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="nvapi-main">
+      <UniqueIdentifier>{4bdacb74-a678-4604-82be-509ebdf6b176}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="nvapi-main\NvApiDriverSettings.h">
+      <Filter>nvapi-main</Filter>
+    </ClInclude>
+    <ClInclude Include="nvapi-main\nvHLSLExtns.h">
+      <Filter>nvapi-main</Filter>
+    </ClInclude>
+    <ClInclude Include="nvapi-main\nvHLSLExtnsInternal.h">
+      <Filter>nvapi-main</Filter>
+    </ClInclude>
+    <ClInclude Include="nvapi-main\nvShaderExtnEnums.h">
+      <Filter>nvapi-main</Filter>
+    </ClInclude>
+    <ClInclude Include="nvapi-main\nvapi.h">
+      <Filter>nvapi-main</Filter>
+    </ClInclude>
+    <ClInclude Include="nvapi-main\nvapi_interface.h">
+      <Filter>nvapi-main</Filter>
+    </ClInclude>
+    <ClInclude Include="nvapi-main\nvapi_lite_common.h">
+      <Filter>nvapi-main</Filter>
+    </ClInclude>
+    <ClInclude Include="nvapi-main\nvapi_lite_d3dext.h">
+      <Filter>nvapi-main</Filter>
+    </ClInclude>
+    <ClInclude Include="nvapi-main\nvapi_lite_salend.h">
+      <Filter>nvapi-main</Filter>
+    </ClInclude>
+    <ClInclude Include="nvapi-main\nvapi_lite_salstart.h">
+      <Filter>nvapi-main</Filter>
+    </ClInclude>
+    <ClInclude Include="nvapi-main\nvapi_lite_sli.h">
+      <Filter>nvapi-main</Filter>
+    </ClInclude>
+    <ClInclude Include="nvapi-main\nvapi_lite_stereo.h">
+      <Filter>nvapi-main</Filter>
+    </ClInclude>
+    <ClInclude Include="nvapi-main\nvapi_lite_surround.h">
+      <Filter>nvapi-main</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
